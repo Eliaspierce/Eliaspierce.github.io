@@ -2,7 +2,7 @@
 // File: twc-weather-extension.js
 // No build step. Load it in TurboWarp: Custom Extensions -> Load from file / URL.
 //
-// Covers with apiKey=e1f10a1e78da46f5b10a1e78da96f525, format=json, units=e (imperial):
+// Covers with apiKey=6532d6454b8aa370768e63d6ba5a832e, format=json, units=e (imperial):
 //   - Current Weather      : v3/wx/observations/current
 //   - Hourly Weather       : v3/wx/forecast/hourly/2day  (48 hours, index 0-47)
 //   - Daily Weather        : v3/wx/forecast/daily/5day   (index 0-5)
@@ -25,7 +25,7 @@
     throw new Error('TWC Weather extension must run unsandboxed (TurboWarp custom extension).');
   }
 
-  const DEFAULT_API_KEY = 'e1f10a1e78da46f5b10a1e78da96f525';
+  const DEFAULT_API_KEY = '6532d6454b8aa370768e63d6ba5a832e';
   const BASE = 'https://api.weather.com';
   const UNITS = 'e'; // metric=e means English/imperial: F, mph, inHg, miles
   const LANG = 'en-US';
